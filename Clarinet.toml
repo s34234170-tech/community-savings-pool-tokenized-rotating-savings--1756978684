@@ -8,12 +8,17 @@ requirements = []
 [contracts.cycle]
 path = 'contracts/cycle.clar'
 clarity_version = 3
-epoch = 'latest'
+epoch = '3.2'
 
 [contracts.pool]
 path = 'contracts/pool.clar'
 clarity_version = 3
 epoch = '3.2'
+
+[contracts.withdrawal]
+path = 'contracts/withdrawal.clar'
+clarity_version = 3
+epoch = 'latest'
 [repl.analysis]
 passes = ['check_checker']
 
